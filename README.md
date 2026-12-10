@@ -2,7 +2,7 @@
 
 **Full Stack Developer | Generative AI & Backend Engineer (2027 Grad) · TypeScript · • JavaScript • C++ • Next.js • React • Node.js · Python · RESTful APIs • Express.js • LLMs • RAG • PostgreSQL • MongoDB • MySQL**
 
-I build RAG systems, LLM-powered features, and secure backend APIs, and I test them for things like tenant isolation and retrieval quality. B.E. student in Computer Science & Engineering (Cybersecurity-IoT), open to Generative AI and backend engineering roles.
+I build RAG systems, LLM-powered features, and secure backend APIs, and I have tested them for things like tenant isolation and retrieval quality. B.E. student in Computer Science & Engineering (Cybersecurity-IoT), open to Generative AI and backend engineering roles.
 
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail&logoColor=white)](mailto:abhinvsharma.dev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-sharma-0904393aa?utm_source=share_via&utm_content=profile&utm_medium=member_android)
