@@ -37,7 +37,7 @@ I build RAG systems, LLM-powered features, and secure backend APIs, and I have t
 - Deployed on Vercel.
 
 ### 3. MegaBlog — Full-Stack Blogging Platform
-`React` · `Redux Toolkit` · `Appwrite` · `Tailwind CSS` · [Live](https://github.com/abhi-4567/megaBlog.git) · [GitHub](https://github.com/abhi-4567/megaBlog.git)
+`React` · `Redux Toolkit` · `Appwrite` · `Tailwind CSS` · [Live](https://mega-blog-amber-two.vercel.app/) · [GitHub](https://github.com/abhi-4567/megaBlog.git)
 
 - Full-stack blogging platform with Appwrite handling authentication, database, and storage.
 - Global state management with Redux Toolkit and a responsive Tailwind CSS interface.
