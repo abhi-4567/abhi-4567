@@ -30,20 +30,20 @@ I build RAG systems, LLM-powered features, and secure backend APIs, and I have t
 - **Retrieval quality:** Hybrid search (pgvector + PostgreSQL full-text, merged via Reciprocal Rank Fusion) improved recall@5 from 64% to 81% on a 40-question eval set, with ~180 ms p95 retrieval latency.
 
 ### 2. Lo-Feedback — Anonymous Feedback Platform with AI
-`Next.js` · `TypeScript` · `MongoDB` · `Tailwind CSS` · `Vercel AI SDK` · [Live](https://lofeedback.vercel.app/) · [GitHub](YOUR_REPO_LINK)
+`Next.js` · `TypeScript` · `MongoDB` · `Tailwind CSS` · `Vercel AI SDK` · [Live](https://lofeedback.vercel.app/) · [GitHub](https://github.com/abhi-4567/Lo-feedback.git)
 
 - Full-stack platform where users create accounts and receive anonymous messages, with secure auth and feedback management.
 - AI-powered message generation to help users compose personalized feedback.
 - Deployed on Vercel.
 
 ### 3. MegaBlog — Full-Stack Blogging Platform
-`React` · `Redux Toolkit` · `Appwrite` · `Tailwind CSS` · [Live](YOUR_LIVE_LINK) · [GitHub](YOUR_REPO_LINK)
+`React` · `Redux Toolkit` · `Appwrite` · `Tailwind CSS` · [Live](https://github.com/abhi-4567/megaBlog.git) · [GitHub](https://github.com/abhi-4567/megaBlog.git)
 
 - Full-stack blogging platform with Appwrite handling authentication, database, and storage.
 - Global state management with Redux Toolkit and a responsive Tailwind CSS interface.
 
 ### 4. VideoNet — Video Sharing Platform Backend
-`Node.js` · `Express.js` · `MongoDB` · `Mongoose` · `JWT` · `Multer` · `Cloudinary` · [GitHub](YOUR_REPO_LINK)
+`Node.js` · `Express.js` · `MongoDB` · `Mongoose` · `JWT` · `Multer` · `Cloudinary` · [GitHub](https://github.com/abhi-4567/backend_01.git)
 
 - **REST APIs:** User authentication, video management, channel subscriptions, and community interactions.
 - **Security:** JWT-based auth, password hashing, and modular middleware for secure request handling.
